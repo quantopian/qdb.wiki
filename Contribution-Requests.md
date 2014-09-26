@@ -1,0 +1,14 @@
+We are welcoming contributions from the community.
+Here is a list of topics, ideas, and projects where we could use your help!
+
+## Work with other concurrency libraries ##
+
+Currently qdb only supports gevent; however, it would be ideal if it supported other
+popular concurrency libraries like eventlet and twisted.
+
+## C Tracer ##
+Currently, qdb slows down the execution of the application by a noticable amount.
+Ideally, debugging should not take a dramatic toll on the preformance of the application.
+If there was an optionally trace function written as a CPython extension, this would
+speed up tracing.
+ 
