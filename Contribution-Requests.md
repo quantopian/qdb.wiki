@@ -3,8 +3,9 @@ Here is a list of topics, ideas, and projects where we could use your help!
 
 ## Work with other concurrency libraries ##
 
-Currently qdb only supports gevent; however, it would be ideal if it supported other
-popular concurrency libraries like eventlet and twisted.
+Currently qdb only supports gevent (when the process being traced is using
+gevent); however, it would be ideal if it supported other popular concurrency
+libraries like eventlet and twisted.
 
 ## C Tracer ##
 Currently, qdb slows down the execution of the application by a noticeable amount.
